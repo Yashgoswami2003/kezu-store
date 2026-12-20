@@ -1,0 +1,308 @@
+[
+{
+  "model": "store.category",
+  "pk": 1,
+  "fields": {
+    "name": "Women's Collection"
+  }
+},
+{
+  "model": "store.category",
+  "pk": 2,
+  "fields": {
+    "name": "Men's Collection"
+  }
+},
+{
+  "model": "store.category",
+  "pk": 3,
+  "fields": {
+    "name": "Couples Gift"
+  }
+},
+{
+  "model": "store.category",
+  "pk": 4,
+  "fields": {
+    "name": "Car Perfume"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 1,
+  "fields": {
+    "title": "DRAMATIC",
+    "category": 1,
+    "price": "299.00",
+    "description": "Opens with Lorraine & Cool Mint - fresh, airy, exquisite Heart of White Lily & Rose - soft, dramatic, feminine floral Settles into Driftwood & Musk - clean, elegant, long lasting on clothes.",
+    "image": "products/Dramatic.jpeg",
+    "scent_notes": "Lorraine, Cool Mint, White Lily, Rose, Driftwood, Musk",
+    "is_available": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 2,
+  "fields": {
+    "title": "QUEEN BEE",
+    "category": 1,
+    "price": "299.00",
+    "description": "Starts with sweet Orange & Raspberry,  Heart of Jasmine that turns heads Dries down to Honey, Amber, Patchouli.",
+    "image": "products/Queen_Bee.jpeg",
+    "scent_notes": "Sweet Orange, Raspberry, Jasmine, Honey, Amber, Patchouli",
+    "is_available": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 3,
+  "fields": {
+    "title": "BEAUTIFUL MESS",
+    "category": 1,
+    "price": "299.00",
+    "description": "Opens with fresh Peony, Citrus & Red Berries Blooms into Rose, Osmanthus & Frangipani Settles into Patchouli, Sandalwood & Pink Pepper - soft, graceful & long lasting on clothes.",
+    "image": "products/Beautiful_Mess.jpeg",
+    "scent_notes": "Peony, Citrus, Red Berries, Rose, Sandalwood, Pink Pepper",
+    "is_available": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 4,
+  "fields": {
+    "title": "BOLD",
+    "category": 1,
+    "price": "299.00",
+    "description": "Opens with Cardamom, Ginger & Chili Pepper - warm, spicy, bold Heart of Vetiver, Smoke & Nutmeg - deep, smoky, powerful Settles into Amber, Oud Wood & Patchouli - rich, long lasting, pure craftsmanship on clothes.",
+    "image": "products/Bold.jpeg",
+    "scent_notes": "",
+    "is_available": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 5,
+  "fields": {
+    "title": "HUSTLER",
+    "category": 1,
+    "price": "299.00",
+    "description": "Opens with Green Tea & White Peach - fresh and focused Blooms into White Lily & Rose - clean elegance\r\nSettles into Cedarwood, White Musk & Tonka Bean - soft, powerful, all-day comfort on clothes.",
+    "image": "products/Hustler.jpeg",
+    "scent_notes": "",
+    "is_available": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 6,
+  "fields": {
+    "title": "CHARMER",
+    "category": 2,
+    "price": "299.00",
+    "description": "Opens with Green Tea & Cool Mint - fresh, airy, magnetic  Heart of White Lily & Rose - soft, charming, irresistible Settles into Driftwood & White Musk - clean, smooth, long-lasting",
+    "image": "products/Charmer.jpeg",
+    "scent_notes": "",
+    "is_available": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 7,
+  "fields": {
+    "title": "ALPHA",
+    "category": 2,
+    "price": "299.00",
+    "description": "Opens with Cardamom & Ginger - spicy, fiery, bold. Heart of Amber & Cinnamon - warm, powerful, charismatic. Settles into Ambroxan & Musk - intense, dominant, unforgettable.",
+    "image": "products/The_Alpha.jpeg",
+    "scent_notes": "",
+    "is_available": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 8,
+  "fields": {
+    "title": "STOIC",
+    "category": 2,
+    "price": "299.00",
+    "description": "Opens with Ginger & Cardamom - sharp, cold, daring. Heart of Burning Wood & Nutmeg - smoky, deep, unmoved. Settles into Amber & Vanilla - warm, addictive, long-lasting.",
+    "image": "products/Stoic.jpeg",
+    "scent_notes": "",
+    "is_available": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 9,
+  "fields": {
+    "title": "ICON",
+    "category": 2,
+    "price": "299.00",
+    "description": "Opens with Cardamom & Bergamot - fresh, refined, confident. Heart of Iris & Cedarwood - elegant, smooth, iconic. Settles into Ambergris & Sandalwood - rich, luxurious, powerful.",
+    "image": "products/Icon.jpeg",
+    "scent_notes": "",
+    "is_available": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 10,
+  "fields": {
+    "title": "REBEL",
+    "category": 2,
+    "price": "299.00",
+    "description": "Opens with Bergamot & Black Pepper - raw, fresh, fearless. Heart of Lavender & Patchouli - wild, earthy, free. Settles into Ambroxan & Cedar - woody, noble, untamed.",
+    "image": "products/Rebel.jpeg",
+    "scent_notes": "",
+    "is_available": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 11,
+  "fields": {
+    "title": "Beautiful Mess + Charmer",
+    "category": 3,
+    "price": "399.00",
+    "description": "For the love that's messy, magnetic, and unforgettable. She is artfully undone. He is effortlessly charming.",
+    "image": "products/Charmer_and_beautiful_mess.jpeg",
+    "scent_notes": "",
+    "is_available": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 12,
+  "fields": {
+    "title": "Queen Bee + The Alpha",
+    "category": 3,
+    "price": "399.00",
+    "description": "Power meets power. Not a love story, a legacy. For the couple who doesn't follow — they lead.",
+    "image": "products/Queen_bee_and_The_alpha.jpeg",
+    "scent_notes": "",
+    "is_available": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 13,
+  "fields": {
+    "title": "Hustler + Rebel",
+    "category": 3,
+    "price": "399.00",
+    "description": "For the dreamers who built their own rules. Driven, daring, and always in it together.",
+    "image": "products/Rebel_and_hustler.jpeg",
+    "scent_notes": "",
+    "is_available": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 14,
+  "fields": {
+    "title": "Bold + Stoic",
+    "category": 3,
+    "price": "399.00",
+    "description": "Soft fire and quiet strength. She speaks her heart. He holds the world steady. Perfectly balanced.",
+    "image": "products/Stoic_abd_Bold.jpeg",
+    "scent_notes": "",
+    "is_available": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 15,
+  "fields": {
+    "title": "Dramatic + Icon",
+    "category": 3,
+    "price": "399.00",
+    "description": "For the couple who turns every entrance into a moment. She is the drama. He is the icon. Together, unforgettable.",
+    "image": "products/Icon_and_The_dramatic.jpeg",
+    "scent_notes": "",
+    "is_available": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 16,
+  "fields": {
+    "title": "Sandalwood car perfume",
+    "category": 4,
+    "price": "399.00",
+    "description": "",
+    "image": "products/Sandalwood.jpeg",
+    "scent_notes": "",
+    "is_available": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 17,
+  "fields": {
+    "title": "Vanilla car perfume",
+    "category": 4,
+    "price": "399.00",
+    "description": "",
+    "image": "products/Vanilla.jpeg",
+    "scent_notes": "",
+    "is_available": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 18,
+  "fields": {
+    "title": "Lavender car perfume",
+    "category": 4,
+    "price": "399.00",
+    "description": "",
+    "image": "products/Lavender.jpeg",
+    "scent_notes": "",
+    "is_available": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 19,
+  "fields": {
+    "title": "Fruity fragrance car perfume",
+    "category": 4,
+    "price": "399.00",
+    "description": "",
+    "image": "products/Fruity.jpeg",
+    "scent_notes": "",
+    "is_available": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 20,
+  "fields": {
+    "title": "Jasmine car perfume",
+    "category": 4,
+    "price": "399.00",
+    "description": "",
+    "image": "products/Jasmine.jpeg",
+    "scent_notes": "",
+    "is_available": true
+  }
+},
+{
+  "model": "store.feedback",
+  "pk": 1,
+  "fields": {
+    "user": null,
+    "customer_name": "Akshat",
+    "fragrance_name": "Sandalwood",
+    "rating": 5,
+    "message": "...",
+    "owner_reply": "",
+    "owner_replied_at": null,
+    "likes_count": 0,
+    "dislikes_count": 0,
+    "owner_token": "51eb4421-b52b-4c98-83fb-3d185c46b7e6",
+    "is_public": true,
+    "created_at": "2026-11-22T14:27:12.526Z"
+  }
+}
+]

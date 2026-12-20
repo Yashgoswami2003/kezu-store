@@ -37,6 +37,10 @@ ALLOWED_HOSTS = [
     'www.kezuandco.com',
 ]
 
+_render_host = os.environ.get('RENDER_EXTERNAL_HOSTNAME')
+if _render_host and _render_host not in ALLOWED_HOSTS:
+    ALLOWED_HOSTS.append(_render_host)
+
 
 # Application definition
 
@@ -67,7 +71,10 @@ ROOT_URLCONF = 'kezu_store.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [BASE_DIR],
+        'DIRS': [
+            BASE_DIR / 'templates',
+            BASE_DIR,
+        ],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
